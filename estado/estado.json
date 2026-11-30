@@ -2,42 +2,42 @@
  "schema": "atlas-estado/1",
  "rule": "atlas-slow-ensemble-v1",
  "symbol": "BTCUSDT",
- "day": "2026-11-28",
- "close": 59373.34,
- "votes": 0,
+ "day": "2026-11-29",
+ "close": 60013.02,
+ "votes": 1,
  "rules": 38,
  "exposure": 0.0,
- "vol30": 0.455,
- "entry_level": 75302.6,
- "exit_level": 72494.04,
- "entry_distance_pct": 26.83,
- "exit_distance_pct": 22.1,
+ "vol30": 0.4602,
+ "entry_level": 75840.97,
+ "exit_level": 72320.74,
+ "entry_distance_pct": 26.37,
+ "exit_distance_pct": 20.51,
  "next_votes": {
   "up": [
    {
     "family": "momentum",
     "n": 154,
-    "price": 59577.01
+    "price": 60260.21
    },
    {
     "family": "momentum",
     "n": 140,
-    "price": 63780.0
-   },
-   {
-    "family": "momentum",
-    "n": 112,
-    "price": 64901.59
+    "price": 62334.52
    },
    {
     "family": "momentum",
     "n": 126,
-    "price": 65399.99
+    "price": 63755.86
+   },
+   {
+    "family": "momentum",
+    "n": 112,
+    "price": 63970.01
    },
    {
     "family": "momentum",
     "n": 168,
-    "price": 65746.45
+    "price": 66328.74
    }
   ],
   "down": []
@@ -56,11 +56,11 @@
    "total": 9
   }
  },
- "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 75.303 $ (+26.8 %), con una exposición de 50 %.",
+ "summary_es": "La regla está fuera con 1/38 votos. Volvería a entrar con un cierre diario por encima de 75.841 $ (+26.4 %), con una exposición de 50 %.",
  "portfolio": {
   "equity_at_close": 950.09,
   "return_pct": -4.99,
-  "hold_return_pct": -20.42,
+  "hold_return_pct": -19.57,
   "start": "2026-11-12",
   "basis": "close"
  },
@@ -68,14 +68,14 @@
   "fee_per_side": 0.002,
   "equity_at_close": 1000.0,
   "return_pct": 0.0,
-  "hold_return_pct": -8.67,
+  "hold_return_pct": -7.69,
   "start": "2026-11-17",
   "basis": "close"
  },
  "mia": {
   "verdict": "OK",
-  "day": "2026-11-28"
+  "day": "2026-11-29"
  },
- "published_utc": "2026-11-29T00:27:23Z",
+ "published_utc": "2026-11-30T00:33:27Z",
  "simulation_only": true
 }
