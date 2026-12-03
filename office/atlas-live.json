@@ -76,15 +76,15 @@
     "signal_day": "2026-11-12",
     "exec_day": "2026-11-13",
     "source": {
-      "status": "C:\\Users\\Miguel\\.codex\\visualizations\\2026\\09\\11\\01a0915f-07d1-7300-bebc-93b002c37129\\atlas-sim\\bot-state\\status.json",
-      "decisions": "C:\\Users\\Miguel\\.codex\\visualizations\\2026\\09\\11\\01a0915f-07d1-7300-bebc-93b002c37129\\atlas-sim\\bot-state\\decisions.csv",
-      "trades": "C:\\Users\\Miguel\\.codex\\visualizations\\2026\\09\\11\\01a0915f-07d1-7300-bebc-93b002c37129\\atlas-sim\\bot-state\\trades.csv"
+      "status": "status.json del bot de simulacion",
+      "decisions": "decisions.csv",
+      "trades": "trades.csv"
     }
   },
   "mia": {
     "folder": "2026-11-14",
     "audit_day": "2026-11-14",
-    "source": "C:\\Users\\Miguel\\AppData\\Local\\atlas-cloud\\cloud_out\\2026-11-14",
+    "source": "sesion diaria de Mia en la nube (Claude Managed Agents)",
     "verdict": {
       "fecha_utc": "2026-11-13",
       "veredicto": "OK",

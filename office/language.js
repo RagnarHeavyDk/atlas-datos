@@ -16,7 +16,7 @@ if (atlasSpanish) {
   for (const link of document.querySelectorAll('a[href]')) {
     const url = new URL(link.href);
     if (url.origin === location.origin && url.pathname.endsWith('/parte/')) { url.hash = 'es'; link.href = url.href; }
-    if (url.origin === location.origin && routes.has(url.pathname.split('/').at(-1))) {
+    if (url.origin === location.origin && (routes.has(url.pathname.split('/').at(-1)) || ['/guia/', '/hoy/'].includes(url.pathname))) {
       url.searchParams.set('lang', 'es');
       link.href = url.href;
     }

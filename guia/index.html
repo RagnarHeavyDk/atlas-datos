@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to read ATLAS</title>
+<meta name="description" content="How to read ATLAS: the frozen BTC drawdown-brake rule, the TradingView panel, what to expect and why the data can be trusted. Simulation only.">
+<link rel="icon" href="../office/mark-1.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;700;800&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Guia publica de ATLAS. Misma ambientacion oscura que la Sala de control, elegida a proposito (la marca es oscura en ambos modos). */
+:root{
+  --void:#050607; --deck:#0b0d0f; --panel:#101316; --line:#262c31; --line-hi:#3a434a;
+  --fg:#dfe3e6; --muted:#8f99a1; --dim:#5f686f;
+  --signal:#ff2b3f; --signal-dim:#7a1620; --amber:#f2b441; --cyan:#53d6e6; --ok:#5be38c;
+  --f-display:"Saira Condensed","Arial Narrow",Arial,sans-serif;
+  --f-body:"Barlow","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--void:#050607;--fg:#dfe3e6}}
+:root[data-theme="dark"]{--void:#050607;--fg:#dfe3e6}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--void);color:var(--fg)}
+body{font-family:var(--f-body);font-size:16px;line-height:1.6;padding:0 16px 56px}
+html[data-lang="en"] [lang="es"], html[data-lang="es"] [lang="en"]{display:none!important}
+a{color:var(--cyan);text-underline-offset:3px}
+.wrap{max-width:880px;margin:0 auto}
+/* barra */
+.sysbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding-block:14px;border-bottom:1px solid var(--line);
+  font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;color:var(--fg);text-decoration:none}
+.brand svg{width:32px;height:32px;flex:none}
+.brand b{font-family:var(--f-display);font-weight:800;font-size:21px;letter-spacing:.22em}
+.brand span{color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:4px 9px;border:1px solid var(--line-hi)}
+.chip.sim{border-color:var(--signal-dim);color:var(--signal)}
+.dot{width:7px;height:7px;background:currentColor;display:inline-block}
+.langs{display:inline-flex;border:1px solid var(--line-hi)}
+.langs button{all:unset;cursor:pointer;padding:4px 10px;font:inherit;color:var(--muted)}
+.langs button[aria-pressed="true"]{background:var(--fg);color:var(--void)}
+.langs button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+/* cabecera */
+.head{padding:44px 0 8px}
+.eyebrow{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--signal);text-transform:uppercase}
+h1{font-family:var(--f-display);font-weight:800;font-size:clamp(44px,9vw,88px);line-height:.9;margin:10px 0 0;text-transform:uppercase;text-wrap:balance}
+h1 em{font-style:normal;color:var(--signal)}
+.lead{font-size:19px;max-width:58ch;color:var(--muted);margin:18px 0 0}
+.lead strong{color:var(--fg);font-weight:600}
+/* indice */
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
+.toc a{display:inline-block;padding:6px 10px;border:1px solid var(--line);color:var(--muted);text-decoration:none}
+.toc a:hover,.toc a:focus-visible{border-color:var(--line-hi);color:var(--fg)}
+/* foto del dia */
+.today{margin:34px 0 0;background:var(--panel);border:1px solid var(--line);padding:18px 18px 16px;
+  clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%)}
+.today-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.today-top b{color:var(--fg);font-weight:600}
+.state{font-family:var(--f-display);font-weight:800;font-size:40px;letter-spacing:.04em;text-transform:uppercase;margin:10px 0 2px;line-height:1}
+.state.out{color:var(--muted)} .state.in{color:var(--ok)}
+.meter{position:relative;height:30px;margin:18px 0 8px}
+.meter .track{position:absolute;inset:11px 0;background:#1a2025;border:1px solid var(--line)}
+.meter .fill{position:absolute;left:0;top:11px;bottom:11px;background:var(--cyan);width:0;transition:width .6s}
+.meter .mk{position:absolute;top:0;bottom:0;width:2px}
+.meter .mk span{position:absolute;top:-2px;left:6px;font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;white-space:nowrap}
+.mk.exit{background:var(--amber)} .mk.exit span{color:var(--amber);left:auto;right:6px}
+.mk.entry{background:var(--signal)} .mk.entry span{color:var(--signal)}
+.scale{display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:10px;color:var(--dim)}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 0}
+@media (max-width:640px){.kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kv div{border-top:1px solid var(--line);padding-top:8px;min-width:0}
+.kv dt{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.kv dd{margin:2px 0 0;font-family:var(--f-mono);font-size:15px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.today .note{font-size:13px;color:var(--dim);margin:14px 0 0}
+/* secciones */
+section.s{padding-top:52px}
+h2{display:flex;align-items:baseline;gap:12px;font-family:var(--f-display);font-weight:700;font-size:30px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 12px;line-height:1.1}
+h2 small{font-family:var(--f-mono);font-size:11px;color:var(--signal);letter-spacing:.1em;font-weight:400}
+p{margin:0 0 14px;max-width:68ch}
+.point{font-size:18px;color:var(--fg)}
+ul,ol{margin:0 0 14px;padding-left:22px;max-width:68ch}
+li{margin:0 0 8px}
+li::marker{color:var(--signal);font-family:var(--f-mono)}
+strong{font-weight:600}
+.tbl{overflow-x:auto;margin:6px 0 16px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--deck)}
+tr:last-child td{border-bottom:0}
+td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.atlas td:first-child{color:var(--cyan);font-weight:600}
+.bad{color:var(--signal)} .good{color:var(--ok)}
+.trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:8px 0 0;padding:0;list-style:none;max-width:none}
+@media (max-width:640px){.trust{grid-template-columns:minmax(0,1fr)}}
+.trust li{background:var(--panel);border:1px solid var(--line);padding:14px 16px;margin:0}
+.trust b{display:block;font-family:var(--f-display);font-size:19px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+details{border-top:1px solid var(--line);padding:12px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;gap:10px}
+summary::before{content:"+";font-family:var(--f-mono);color:var(--signal);width:12px;flex:none}
+details[open] summary::before{content:"\2212"}
+details p{margin:8px 0 0 22px}
+.legal{margin-top:52px;border:1px solid var(--signal-dim);padding:18px;background:#0c0708}
+.legal h2{font-size:22px}
+.legal p,.legal li{font-size:14.5px;color:var(--muted)}
+footer{margin-top:36px;font-family:var(--f-mono);font-size:11px;color:var(--dim);letter-spacing:.06em}
+
+/* Local site integration */
+.navlink{font:inherit;color:var(--muted);text-decoration:none}.legal-draft{color:var(--amber)!important} .sysbar>*{max-width:100%} pre{max-width:100%;overflow-x:auto} .integration-links{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="sysbar">
+    <a class="brand" href="../office/" aria-label="ATLAS">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="37" height="37" fill="none" stroke="#3a434a" stroke-width="1.5"/>
+        <path d="M1.5 9V1.5H9M31 1.5h7.5V9M38.5 31v7.5H31M9 38.5H1.5V31" fill="none" stroke="#ff2b3f" stroke-width="2"/>
+        <path d="M8 31 20 8l12 23h-6.5L20 20.5 14.5 31Z" fill="#dfe3e6"/>
+        <path d="M17.2 26h5.6l1.4 2.7h-8.4Z" fill="#ff2b3f"/>
+      </svg>
+      <b>ATLAS</b><span lang="en">// Guide</span><span lang="es">// Guía</span>
+    </a>
+    <a class="navlink" href="../hoy/"><span lang="en">BTC today</span><span lang="es">BTC hoy</span></a>
+    <span class="chip sim"><span class="dot"></span><span lang="en">Simulation · no real orders</span><span lang="es">Simulación · sin órdenes reales</span></span>
+    <span class="langs" role="group" aria-label="Language / Idioma">
+      <button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="es" aria-pressed="false">ES</button>
+    </span>
+  </header>
+
+  <section class="head">
+    <div class="eyebrow" lang="en">Read this first</div><div class="eyebrow" lang="es">Lee esto primero</div>
+    <h1 lang="en">How to read <em>ATLAS</em></h1><h1 lang="es">Cómo leer <em>ATLAS</em></h1>
+    <p class="lead" lang="en"><strong>ATLAS is a drawdown brake for BTC, not a money machine.</strong> It tries to be in when the market rises strongly and out when it sinks for weeks. It earns less than holding, and falls a lot less.</p>
+    <p class="lead" lang="es"><strong>ATLAS es un freno de caídas para BTC, no una máquina de ganar.</strong> Intenta estar dentro cuando el mercado sube con fuerza y fuera cuando se hunde durante semanas. Gana menos que mantener y cae bastante menos.</p>
+    <ul class="toc" lang="en">
+      <li><a href="#rule">The rule</a></li><li><a href="#panel">The panel</a></li><li><a href="#expect">What to expect</a></li><li><a href="#trust">Why trust it</a></li><li><a href="#faq">FAQ</a></li><li><a href="#legal">Legal</a></li>
+    </ul>
+    <ul class="toc" lang="es">
+      <li><a href="#rule">La regla</a></li><li><a href="#panel">El panel</a></li><li><a href="#expect">Qué esperar</a></li><li><a href="#trust">Por qué fiarse</a></li><li><a href="#faq">Preguntas</a></li><li><a href="#legal">Aviso legal</a></li>
+    </ul>
+  </section>
+
+  <aside class="today" aria-live="polite">
+    <div class="today-top">
+      <span lang="en">Last daily close · BTCUSDT</span><span lang="es">Último cierre diario · BTCUSDT</span>
+      <span><b id="t-day">—</b> · <span lang="en">audit</span><span lang="es">auditoría</span> <b id="t-mia">—</b></span>
+    </div>
+    <div class="state out" id="t-state"><span lang="en">Loading…</span><span lang="es">Cargando…</span></div>
+    <div class="meter" aria-hidden="true">
+      <div class="track"></div><div class="fill" id="t-fill"></div>
+      <div class="mk exit" style="left:calc(15/38*100%)"><span lang="en">exit ≤15</span><span lang="es">salida ≤15</span></div>
+      <div class="mk entry" style="left:calc(23/38*100%)"><span lang="en">entry 23</span><span lang="es">entrada 23</span></div>
+    </div>
+    <div class="scale"><span>0</span><span id="t-votes-label">—/38</span><span>38</span></div>
+    <dl class="kv">
+      <div><dt lang="en">Close</dt><dt lang="es">Cierre</dt><dd id="t-close">—</dd></div>
+      <div><dt lang="en">Exposure</dt><dt lang="es">Exposición</dt><dd id="t-expo">—</dd></div>
+      <div><dt lang="en">Entry level</dt><dt lang="es">Nivel de entrada</dt><dd id="t-entry">—</dd></div>
+      <div><dt lang="en">Exit level</dt><dt lang="es">Nivel de salida</dt><dd id="t-exit">—</dd></div>
+    </dl>
+    <p class="note" id="t-note"><span lang="en">Read live from the public record on GitHub, published every night after the audit.</span><span lang="es">Leído en directo del registro público en GitHub, que se publica cada noche tras la auditoría.</span></p>
+  </aside>
+
+  <section class="s" id="rule">
+    <h2><small>01</small><span lang="en">The rule in plain words</span><span lang="es">La regla en palabras</span></h2>
+    <p class="point" lang="en">ATLAS is a vote: 38 slow rules look at the BTC price and each one votes “in” or “out”.</p>
+    <p class="point" lang="es">ATLAS es una votación: 38 reglas lentas miran el precio de BTC y cada una vota «dentro» o «fuera».</p>
+    <div class="tbl"><table>
+      <thead><tr><th lang="en">Family</th><th lang="es">Familia</th><th lang="en">What it checks</th><th lang="es">Qué mira</th><th lang="en">Lookbacks</th><th lang="es">Plazos</th></tr></thead>
+      <tbody>
+        <tr><td lang="en">Moving averages</td><td lang="es">Medias</td><td lang="en">Is the price above its average?</td><td lang="es">¿El precio está por encima de su media?</td><td lang="en">100–250 days</td><td lang="es">100–250 días</td></tr>
+        <tr><td lang="en">Momentum</td><td lang="es">Impulso</td><td lang="en">Is the price higher than X days ago?</td><td lang="es">¿El precio está más alto que hace X días?</td><td lang="en">84–252 days</td><td lang="es">84–252 días</td></tr>
+        <tr><td lang="en">Channels</td><td lang="es">Canales</td><td lang="en">Is the price breaking the period's highs or lows?</td><td lang="es">¿El precio rompe máximos o mínimos del periodo?</td><td lang="en">40–120 days</td><td lang="es">40–120 días</td></tr>
+      </tbody>
+    </table></div>
+    <ol lang="en">
+      <li><strong>Enter</strong> when 23 or more of the 38 rules vote “in”.</li>
+      <li><strong>Exit</strong> when 15 votes or fewer remain. The gap between 15 and 23 avoids jumping in and out every few days.</li>
+      <li><strong>How much:</strong> once in, the size depends on the last 30 days' volatility. A nervous market gets less; never more than 100 %, always in 25 % steps.</li>
+      <li><strong>When:</strong> decided on the daily close (00:00 UTC), executed at the next open. Nothing is decided mid-day.</li>
+    </ol>
+    <ol lang="es">
+      <li><strong>Entrar</strong> cuando 23 o más de las 38 reglas votan «dentro».</li>
+      <li><strong>Salir</strong> cuando quedan 15 votos o menos. El hueco entre 15 y 23 evita entrar y salir cada pocos días.</li>
+      <li><strong>Cuánto:</strong> dentro, el tamaño depende de la volatilidad de los últimos 30 días. Con el mercado nervioso se invierte menos; nunca más del 100 %, siempre en pasos de 25 %.</li>
+      <li><strong>Cuándo:</strong> se decide con el cierre diario (00:00 UTC) y se ejecuta en la apertura siguiente. Nada se decide a mitad de día.</li>
+    </ol>
+    <p lang="en">The rule, atlas-slow-ensemble-v1, is frozen: what you see today is exactly what was tested. It is slow on purpose and needs weeks of trend to change its mind.</p>
+    <p lang="es">La regla, atlas-slow-ensemble-v1, está congelada: lo que ves hoy es exactamente lo que se probó. Es lenta a propósito y necesita semanas de tendencia para cambiar de opinión.</p>
+  </section>
+
+  <section class="s" id="panel">
+    <h2><small>02</small><span lang="en">Reading the TradingView panel</span><span lang="es">Cómo leer el panel en TradingView</span></h2>
+    <p class="point" lang="en">Look at three things, in order: the state (in or out), the votes, and the distance to the level that would change the state.</p>
+    <p class="point" lang="es">Mira tres cosas, en este orden: el estado (dentro o fuera), los votos y la distancia al nivel que cambiaría el estado.</p>
+    <p lang="en">Use it on the daily BTCUSDT chart; on other timeframes or assets it is not the tested rule.</p>
+    <p lang="es">Úsalo en el gráfico diario de BTCUSDT; en otros plazos o activos no es la regla probada.</p>
+    <div class="tbl"><table>
+      <thead><tr><th lang="en">On the panel</th><th lang="es">En el panel</th><th lang="en">What it means</th><th lang="es">Qué significa</th><th lang="en">How to use it</th><th lang="es">Cómo usarlo</th></tr></thead>
+      <tbody>
+        <tr><td lang="en">State and exposure</td><td lang="es">Estado y exposición</td><td lang="en">In at 25–100 % or out (0 %)</td><td lang="es">Dentro con 25–100 % o fuera (0 %)</td><td lang="en">The answer for the day</td><td lang="es">Es la respuesta del día</td></tr>
+        <tr><td lang="en">Votes X/38</td><td lang="es">Votos X/38</td><td lang="en">Rules saying “in”, by family: averages · momentum · channels</td><td lang="es">Reglas que dicen «dentro», por familia: medias · impulso · canales</td><td lang="en">Near 23 = possible entry; near 15 = possible exit</td><td lang="es">Cerca de 23 = posible entrada; cerca de 15 = posible salida</td></tr>
+        <tr><td lang="en">Entry level</td><td lang="es">Nivel de entrada</td><td lang="en">Daily close above which there would be 23 votes</td><td lang="es">Cierre diario a partir del cual habría 23 votos</td><td lang="en">If you are out, the price to watch</td><td lang="es">Si estás fuera, el precio a vigilar</td></tr>
+        <tr><td lang="en">Exit level</td><td lang="es">Nivel de salida</td><td lang="en">Daily close below which 15 votes or fewer would remain</td><td lang="es">Cierre diario por debajo del cual quedarían 15 votos o menos</td><td lang="en">If you are in, your brake</td><td lang="es">Si estás dentro, tu freno</td></tr>
+        <tr><td lang="en">Distance in %</td><td lang="es">Distancia en %</td><td lang="en">How far the price must move to reach that level</td><td lang="es">Cuánto tendría que moverse el precio para llegar a ese nivel</td><td lang="en">Over 10 % = the state is stable</td><td lang="es">Más de un 10 % = el estado es estable</td></tr>
+        <tr><td lang="en">Next votes</td><td lang="es">Próximos votos</td><td lang="en">Prices that would win or lose a vote tomorrow</td><td lang="es">Precios que ganarían o perderían un voto mañana</td><td lang="en">Shows whether a change is getting closer</td><td lang="es">Muestra si el cambio se acerca</td></tr>
+        <tr><td lang="en">Volatility</td><td lang="es">Volatilidad</td><td lang="en">30-day annualised volatility</td><td lang="es">Volatilidad anual de 30 días</td><td lang="en">Explains why exposure is below 100 %</td><td lang="es">Explica por qué la exposición no es del 100 %</td></tr>
+        <tr><td lang="en">Trades · time invested</td><td lang="es">Operaciones · tiempo invertido</td><td lang="en">The rule's history on the chart</td><td lang="es">Historial de la regla en el gráfico</td><td lang="en">Shows how rarely it trades</td><td lang="es">Para ver lo poco que opera</td></tr>
+      </tbody>
+    </table></div>
+    <ul lang="en">
+      <li><strong>Coloured ribbon</strong> under the candles: the state of each past day.</li>
+      <li><strong>Level line:</strong> the current entry or exit price.</li>
+      <li><strong>Cliff warning:</strong> appears when a small price move would flip many votes at once. Watch that close carefully.</li>
+    </ul>
+    <ul lang="es">
+      <li><strong>Cinta de color</strong> bajo las velas: el estado de cada día pasado.</li>
+      <li><strong>Línea de nivel:</strong> el precio de entrada o salida vigente.</li>
+      <li><strong>Aviso de precipicio:</strong> aparece cuando un movimiento pequeño del precio cambiaría muchos votos a la vez. Mira ese cierre con atención.</li>
+    </ul>
+    <p lang="en">Hover over each cell for its full explanation. Only the close of the daily candle counts: during the day the numbers move, but the past never repaints.</p>
+    <p lang="es">Pasa el ratón por cada casilla para ver su explicación. Solo cuenta el cierre de la vela diaria: durante el día las cifras se mueven, pero el pasado no repinta.</p>
+  </section>
+
+  <section class="s" id="expect">
+    <h2><small>03</small><span lang="en">What to expect</span><span lang="es">Qué esperar</span></h2>
+    <p class="point" lang="en">From January 2024 to September 2026, ATLAS earned less than holding BTC, but its worst fall was 19 points smaller. Those years were part of the data used to design the rule, so this is not a clean out-of-sample test.</p>
+    <p class="point" lang="es">De enero de 2024 a septiembre de 2026, ATLAS ganó menos que mantener BTC, pero su peor caída fue 19 puntos menor. Esos años formaron parte de los datos con los que se diseñó la regla, así que no es una prueba limpia fuera de muestra.</p>
+    <div class="tbl"><table>
+      <thead><tr><th lang="en">Jan 2024 – Sep 2026 · fee 0.8 % per side</th><th lang="es">Ene 2024 – sep 2026 · comisión 0,8 % por lado</th><th class="n" lang="en">Annual return</th><th class="n" lang="es">Rentab. anual</th><th class="n" lang="en">Worst fall</th><th class="n" lang="es">Peor caída</th><th class="n" lang="en">Trades</th><th class="n" lang="es">Operaciones</th></tr></thead>
+      <tbody>
+        <tr class="atlas"><td lang="en">ATLAS daily</td><td lang="es">ATLAS diaria</td><td class="n" lang="en">19.5 %</td><td class="n" lang="es">19,5 %</td><td class="n good" lang="en">−34.0 %</td><td class="n good" lang="es">−34,0 %</td><td class="n">28</td></tr>
+        <tr><td lang="en">Hold BTC</td><td lang="es">Mantener BTC</td><td class="n" lang="en">27.8 %</td><td class="n" lang="es">27,8 %</td><td class="n bad" lang="en">−53.0 %</td><td class="n bad" lang="es">−53,0 %</td><td class="n">1</td></tr>
+      </tbody>
+    </table></div>
+    <p lang="en"><strong>When it helps:</strong> in long declines. If BTC falls for weeks, the rule steps out and waits.</p>
+    <p lang="es"><strong>Cuándo ayuda:</strong> en caídas largas. Si BTC baja durante semanas, la regla sale y espera fuera.</p>
+    <p lang="en"><strong>When it costs:</strong></p><p lang="es"><strong>Cuándo cuesta:</strong></p>
+    <ul lang="en">
+      <li><strong>Fast rebounds:</strong> it re-enters late, sometimes 15–25 % above the bottom.</li>
+      <li><strong>Sideways markets:</strong> it can enter and exit with small losses.</li>
+      <li><strong>Strong, very volatile rallies:</strong> it invests less than 100 % and lags behind.</li>
+    </ul>
+    <ul lang="es">
+      <li><strong>Rebotes rápidos:</strong> vuelve a entrar tarde, a veces un 15–25 % por encima del suelo.</li>
+      <li><strong>Mercados laterales:</strong> puede entrar y salir con pequeñas pérdidas.</li>
+      <li><strong>Subidas fuertes y muy volátiles:</strong> invierte menos del 100 % y se queda atrás.</li>
+    </ul>
+    <p lang="en"><strong>What we could not prove:</strong> on BTC from 2012 to 2014 the rule fell less than holding, but did not deliver more return per unit of risk, nor clearly beat chance. The result is “not confirmed”, and we publish it anyway. 4-hour candles did not improve on the daily rule either, so the product is daily only.</p>
+    <p lang="es"><strong>Lo que no hemos podido demostrar:</strong> en BTC de 2012 a 2014 la regla cayó menos que mantener, pero no dio más rentabilidad por unidad de riesgo ni batió claramente al azar. El resultado es «no confirmado», y lo publicamos igual. Las velas de 4 horas tampoco mejoraron a la diaria, así que el producto es solo diario.</p>
+    <p lang="en" style="color:var(--dim);font-size:14px">Historical simulation. Past performance does not guarantee future results.</p>
+    <p lang="es" style="color:var(--dim);font-size:14px">Simulación histórica. El pasado no garantiza el futuro.</p>
+  </section>
+
+  <section class="s" id="trust">
+    <h2><small>04</small><span lang="en">Why you can trust the data</span><span lang="es">Por qué puedes fiarte de los datos</span></h2>
+    <p class="point" lang="en">Every daily decision is audited, published about 30 minutes after the daily close and chained to the previous one.</p>
+    <p class="point" lang="es">Cada decisión diaria se audita, se publica unos 30 minutos después del cierre diario y queda encadenada a la anterior.</p>
+    <ul class="trust" lang="en">
+      <li><b>No repainting</b>Live signal versus the one recomputed afterwards: 0 differences in 132 days.</li>
+      <li><b>Chained log</b>Every close carries the SHA-256 fingerprint of the previous one. Change a published figure and the chain breaks; GitHub's commit times are the independent timestamp.</li>
+      <li><b>Independent auditor</b>Every night Mia recomputes the close with Binance and Kraken data. If anything does not match, nothing is published.</li>
+      <li><b>Public record</b>The log lives in a <a href="https://github.com/RagnarHeavyDk/atlas-datos">public GitHub repository</a>; its history is a timestamp.</li>
+      <li><b>Preregistered tests</b>Scripts are sealed before looking at new data. Tests that go wrong are published too.</li>
+    </ul>
+    <ul class="trust" lang="es">
+      <li><b>Sin repintado</b>Señal en vivo frente a la recalculada después: 0 diferencias en 132 días.</li>
+      <li><b>Registro encadenado</b>Cada cierre lleva la huella SHA-256 del anterior. Si se cambia una cifra ya publicada, la cadena se rompe; la hora de cada commit en GitHub es el sello de tiempo independiente.</li>
+      <li><b>Auditora independiente</b>Cada noche Mia recalcula el cierre con datos de Binance y Kraken. Si algo no cuadra, no se publica.</li>
+      <li><b>Registro público</b>El registro está en un <a href="https://github.com/RagnarHeavyDk/atlas-datos">repositorio público de GitHub</a>; su historial sirve de sello de tiempo.</li>
+      <li><b>Pruebas preregistradas</b>Los scripts se sellan antes de mirar datos nuevos. También publicamos las pruebas que salen mal.</li>
+    </ul>
+  </section>
+
+  <section class="s" id="faq">
+    <h2><small>05</small><span lang="en">Frequently asked questions</span><span lang="es">Preguntas frecuentes</span></h2>
+    <div lang="en">
+      <details><summary>Why is it out if BTC has been rising for two days?</summary><p>It looks at weeks and months, not days. A short rebound does not move enough votes to reach 23.</p></details>
+      <details><summary>Can I use it on 1-hour or 4-hour charts?</summary><p>You can load it, but it is not the tested rule. We tested 4 hours on new data and it did worse than the daily rule.</p></details>
+      <details><summary>Does it work on other cryptocurrencies or on stocks?</summary><p>It is only backed on BTC. In other markets, with real fees, it does not beat holding.</p></details>
+      <details><summary>What fees do the figures include?</summary><p>The main simulated portfolio uses 0.8 % per buy or sell, a conservative fee; we also publish a portfolio at 0.2 %. All figures in this guide use 0.8 %.</p></details>
+      <details><summary>Does the signal change during the day?</summary><p>The panel numbers move with the price, but only the daily close at 00:00 UTC counts.</p></details>
+      <details><summary>Will you change the rule if it goes wrong one day?</summary><p>No. The rule is frozen; changing it after seeing results would invalidate every test.</p></details>
+    </div>
+    <div lang="es">
+      <details><summary>¿Por qué está fuera si BTC lleva dos días subiendo?</summary><p>Porque mira semanas y meses, no días. Un rebote corto no mueve suficientes votos para llegar a 23.</p></details>
+      <details><summary>¿Puedo usarlo en 1 hora o en 4 horas?</summary><p>Puedes cargarlo, pero no es la regla probada. En 4 horas la probamos con datos nuevos y fue peor que la diaria.</p></details>
+      <details><summary>¿Funciona con otras criptomonedas o con acciones?</summary><p>Solo está respaldado en BTC. En otros mercados, con comisiones reales, no mejora a mantener.</p></details>
+      <details><summary>¿Qué comisiones incluyen las cifras?</summary><p>La cartera simulada principal usa 0,8 % por cada compra o venta, una comisión conservadora; también publicamos una cartera al 0,2 %. Todas las cifras de esta guía usan el 0,8 %.</p></details>
+      <details><summary>¿La señal cambia durante el día?</summary><p>Las cifras del panel se mueven con el precio, pero solo cuenta el cierre diario de las 00:00 UTC (01:00 en España en invierno).</p></details>
+      <details><summary>¿Vais a cambiar la regla si un día sale mal?</summary><p>No. La regla está congelada; cambiarla tras ver resultados invalidaría todas las pruebas.</p></details>
+    </div>
+  </section>
+
+  <section class="legal" id="legal">
+    <h2><span lang="en">Legal notice</span><span lang="es">Aviso legal</span></h2>
+    <p class="legal-draft"><span lang="en">Draft · pending legal review</span><span lang="es">Borrador · pendiente de revisión jurídica</span></p>
+    <p lang="en">ATLAS is an educational and analysis tool. All its figures come from simulations, historical or live, with no real money.</p>
+    <p lang="es">ATLAS es una herramienta educativa y de análisis. Todas sus cifras proceden de simulaciones, históricas o en tiempo real, sin dinero real.</p>
+    <ul lang="en">
+      <li>It is not financial advice or a recommendation to buy, sell or hold any asset.</li>
+      <li>Cryptocurrencies are highly volatile and you can lose everything you invest.</li>
+      <li>Past returns, simulated or not, do not guarantee future results.</li>
+      <li>Everyone is responsible for their own decisions; if you need advice, consult an authorised adviser.</li>
+    </ul>
+    <ul lang="es">
+      <li>No es asesoramiento financiero ni una recomendación de comprar, vender o mantener ningún activo.</li>
+      <li>Las criptomonedas son muy volátiles y puedes perder todo lo invertido.</li>
+      <li>Las rentabilidades pasadas, simuladas o no, no garantizan resultados futuros.</li>
+      <li>Cada persona es responsable de sus decisiones; si lo necesitas, consulta a un asesor autorizado.</li>
+    </ul>
+  </section>
+
+  <footer><nav class="integration-links" aria-label="ATLAS"><a href="../office/"><span lang="en">Home</span><span lang="es">Inicio</span></a><a href="../guia/"><span lang="en">Guide</span><span lang="es">Guía</span></a><a href="../hoy/"><span lang="en">BTC today</span><span lang="es">BTC hoy</span></a></nav><span lang="en">ATLAS · atlas-slow-ensemble-v1 · simulation only</span><span lang="es">ATLAS · atlas-slow-ensemble-v1 · solo simulación</span></footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function setLang(l){
+    root.setAttribute('data-lang',l); root.lang=l;
+    document.title = l==='es' ? 'Cómo leer ATLAS' : 'How to read ATLAS';
+    document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed', String(b.dataset.set===l));});
+    try{localStorage.setItem('atlas-lang',l);}catch(e){}
+    render();
+  }
+  var q=new URLSearchParams(location.search).get('lang'), saved=null;
+  try{saved=localStorage.getItem('atlas-lang');}catch(e){}
+  document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set);});});
+
+  var S=null, failed=false;
+  function num(v,dec){
+    if(v==null||isNaN(v)) return '—';
+    var l=root.getAttribute('data-lang');
+    return Number(v).toLocaleString(l==='es'?'es-ES':'en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});
+  }
+  function pct(v){ if(v==null||isNaN(v)) return ''; return ' · '+num(Math.abs(v),1)+' %'; }
+  function render(){
+    var es=root.getAttribute('data-lang')==='es', st=document.getElementById('t-state');
+    if(failed){ st.textContent = es?'Sin conexión con el registro':'Record not reachable'; return; }
+    if(!S) return;
+    var inn=(S.exposure||0)>0;
+    st.className='state '+(inn?'in':'out');
+    st.textContent = inn ? (es?'Dentro · ':'In · ')+num(S.exposure*100,0)+' %' : (es?'Fuera · 0 %':'Out · 0 %');
+    document.getElementById('t-day').textContent=S.day||'—';
+    var m=S.mia&&S.mia.verdict; document.getElementById('t-mia').textContent=m||'—';
+    document.getElementById('t-mia').style.color = m==='OK' ? 'var(--ok)' : 'var(--amber)';
+    document.getElementById('t-fill').style.width=(100*(S.votes||0)/(S.rules||38))+'%';
+    document.getElementById('t-votes-label').textContent=(S.votes!=null?S.votes:'—')+'/'+(S.rules||38)+(es?' votos':' votes');
+    document.getElementById('t-close').textContent=num(S.close,2);
+    document.getElementById('t-expo').textContent=num((S.exposure||0)*100,0)+' %';
+    document.getElementById('t-entry').textContent=num(S.entry_level,2)+pct(S.entry_distance_pct);
+    document.getElementById('t-exit').textContent=num(S.exit_level,2)+pct(S.exit_distance_pct);
+  }
+  setLang(q==='es'||q==='en' ? q : (saved==='es'||saved==='en' ? saved : 'en'));
+  fetch('https://raw.githubusercontent.com/RagnarHeavyDk/atlas-datos/main/estado/estado.json',{cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(j){ S=j; render(); })
+    .catch(function(){ failed=true; render(); });
+})();
+</script>
+</body>
+</html>
