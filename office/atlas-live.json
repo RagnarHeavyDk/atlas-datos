@@ -1,6 +1,6 @@
 {
   "schema": "atlas-live/1",
-  "generated_utc": "2026-12-03T17:26:38+00:00",
+  "generated_utc": "2026-12-05T00:28:08+00:00",
   "simulation_only": true,
   "note": "Simulacion. No es una recomendacion ni una promesa de rentabilidad.",
   "bot": {
@@ -8,23 +8,23 @@
     "symbol": "BTCUSDT",
     "fee_per_side": 0.008,
     "start_date": "2026-11-12",
-    "last_closed_day": "2026-12-02",
-    "last_close": 58934.83,
+    "last_closed_day": "2026-12-04",
+    "last_close": 45500.0,
     "signal": {
       "votes_long": 0,
       "rules": 38,
       "share_long": 0.0,
       "ensemble": 0,
-      "volatility_30d_annual": 0.4536,
+      "volatility_30d_annual": 0.7147,
       "target_exposure": 0.0
     },
     "activation": {
-      "for_close_of": "2026-12-03",
-      "entry_level": 76180.03,
-      "entry_distance_pct": 29.26,
-      "entry_exposure": 0.5,
-      "exit_level": 72213.5,
-      "exit_distance_pct": 22.53,
+      "for_close_of": "2026-12-05",
+      "entry_level": 75913.25,
+      "entry_distance_pct": 66.84,
+      "entry_exposure": 0.25,
+      "exit_level": 72079.83,
+      "exit_distance_pct": 58.42,
       "families": {
         "media": {
           "long": 0,
@@ -42,32 +42,32 @@
       "next_votes_up": [
         {
           "family": "momentum",
-          "n": 154,
-          "price": 61560.0
+          "n": 182,
+          "price": 60884.62
         },
         {
           "family": "momentum",
-          "n": 168,
-          "price": 62958.01
+          "n": 126,
+          "price": 62823.64
         },
         {
           "family": "momentum",
           "n": 112,
-          "price": 63490.86
+          "price": 63086.01
         },
         {
           "family": "momentum",
-          "n": 140,
-          "price": 63830.2
+          "n": 154,
+          "price": 63144.01
         },
         {
           "family": "momentum",
-          "n": 182,
-          "price": 63885.99
+          "n": 168,
+          "price": 64298.01
         }
       ],
       "next_votes_down": [],
-      "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 76.180 $ (+29.3 %), con una exposición de 50 %."
+      "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 75.913 $ (+66.8 %), con una exposición de 25 %."
     },
     "portfolio": {
       "capital": 1000.0,
@@ -76,26 +76,26 @@
       "exposure": 0.0,
       "max_drawdown_pct": -4.99,
       "trades": 2,
-      "days": 21,
+      "days": 23,
       "equity_at_close": 950.09
     },
     "hold_benchmark": {
-      "equity": 719.38,
-      "return_pct": -28.06,
-      "equity_at_close": 789.88,
-      "max_drawdown_pct": -28.06
+      "equity": 606.93,
+      "return_pct": -39.31,
+      "equity_at_close": 609.82,
+      "max_drawdown_pct": -39.31
     },
-    "status_generated_utc": "2026-12-03T17:26:14.766811+00:00",
+    "status_generated_utc": "2026-12-05T00:27:44.335670+00:00",
     "decisions": [
       {
-        "run_utc": "2026-12-03T17:26:14.862244+00:00",
-        "exec_day": "2026-12-03",
-        "signal_day": "2026-12-02",
-        "signal_close": "58934.83",
+        "run_utc": "2026-12-05T00:27:44.416183+00:00",
+        "exec_day": "2026-12-05",
+        "signal_day": "2026-12-04",
+        "signal_close": "45500.0",
         "share_long": "0.0",
-        "vol_30d": "0.4536",
+        "vol_30d": "0.7147",
         "target_exposure": "0.0",
-        "exec_open": "58934.83"
+        "exec_open": "45500.0"
       }
     ],
     "trades": [
@@ -116,8 +116,8 @@
         "equity_after": "950.09"
       }
     ],
-    "signal_day": "2026-12-02",
-    "exec_day": "2026-12-03",
+    "signal_day": "2026-12-04",
+    "exec_day": "2026-12-05",
     "source": {
       "status": "replica_binance.json (sesion diaria de Mia en la nube)",
       "decisions": "decisions.csv",
@@ -125,22 +125,22 @@
     }
   },
   "mia": {
-    "folder": "2026-12-03",
-    "audit_day": "2026-12-03",
+    "folder": "2026-12-05",
+    "audit_day": "2026-12-05",
     "source": "sesion diaria de Mia en la nube (Claude Managed Agents)",
     "verdict": {
-      "fecha_utc": "2026-12-02",
+      "fecha_utc": "2026-12-04",
       "veredicto": "OK",
       "veredicto_codigo": "OK",
       "hallazgos": [
         {
           "comprobacion": "manual",
           "gravedad": "baja",
-          "evidencia": "replica_binance.json: retroactive_start = true; replica_binance.json: days = 21",
-          "explicacion": "La cartera simulada empieza de forma retroactiva el 2026-11-12 y solo cubre 21 días. No hay que presentarla como resultado en vivo ni sacar conclusiones fuertes de ella."
+          "evidencia": "replica_binance.json: retroactive_start = true; start_date = 2026-11-12; portfolio.days = 23",
+          "explicacion": "La cartera simulada empieza de forma retroactiva y cubre pocos días. No es un historial en vivo y no debe presentarse como tal."
         }
       ],
-      "resumen": "Las 10 comprobaciones pasan (checks.json: code_verdict = OK) y Binance y Kraken coinciden al cierre (C7_close_gap: 0.117 %; C10_equity_gap: 0.007 %). La regla está fuera con 0/38 votos y exposición objetivo 0.0. Única nota: el inicio es retroactivo y la muestra es corta.",
+      "resumen": "Todas las comprobaciones pasan (checks.json: code_verdict = OK) y Binance y Kraken coinciden. La regla está fuera: 0/38 votos y exposición objetivo 0.0 (replica_binance.json: signal). Al cierre, cartera 950.09 frente a mantener BTC 609.82 (replica_binance.json: portfolio.equity_at_close, hold_benchmark.equity_at_close); el inicio es retroactivo.",
       "coste_tokens_aprox": null
     },
     "code_verdict": "OK",
@@ -161,7 +161,7 @@
         "id": "C3_fresh",
         "ok": true,
         "critical": true,
-        "detail": "ultima vela cerrada 2026-12-02; esperada 2026-12-02"
+        "detail": "ultima vela cerrada 2026-12-04; esperada 2026-12-04"
       },
       {
         "id": "C4_rule_id",
@@ -179,13 +179,13 @@
         "id": "C6_same_day",
         "ok": true,
         "critical": true,
-        "detail": "binance=2026-12-02 kraken=2026-12-02"
+        "detail": "binance=2026-12-04 kraken=2026-12-04"
       },
       {
         "id": "C7_close_gap",
         "ok": true,
         "critical": true,
-        "detail": "cierre binance=58934.83 kraken=58865.8 diferencia=0.117 % (max 1.0)"
+        "detail": "cierre binance=45500.0 kraken=45432.7 diferencia=0.148 % (max 1.0)"
       },
       {
         "id": "C8_votes_gap",
@@ -203,15 +203,15 @@
         "id": "C10_equity_gap",
         "ok": true,
         "critical": false,
-        "detail": "al cierre 2026-12-02: cartera binance=950.09 kraken=950.02 diferencia=0.007 %; mantener binance=789.88 kraken=789.88 diferencia=0.000 % (max 1.0)"
+        "detail": "al cierre 2026-12-04: cartera binance=950.09 kraken=950.02 diferencia=0.007 %; mantener binance=609.82 kraken=609.63 diferencia=0.031 % (max 1.0)"
       }
     ],
     "checks_passed": "10/10",
-    "signal_day": "2026-12-02",
+    "signal_day": "2026-12-04",
     "sources": {
-      "day": "2026-12-02",
-      "binance_close": 58934.83,
-      "kraken_close": 58865.8,
+      "day": "2026-12-04",
+      "binance_close": 45500.0,
+      "kraken_close": 45432.7,
       "binance_votes": 0,
       "kraken_votes": 0
     }
