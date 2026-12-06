@@ -1042,6 +1042,61 @@
    "logged_utc": "2026-12-05T00:28:01Z",
    "prev": "73472a834d3de4638d82d4b7de885104ff8ea59317ffa68df95d57b5df482a42",
    "hash": "3a49f31b95330e0633c005515c7fac899d8660d3c1ce83f9edfdf61a9d44d99b"
+  },
+  {
+   "schema": "atlas-registro/1",
+   "rule_id": "atlas-slow-ensemble-v1",
+   "symbol": "BTCUSDT",
+   "day": "2026-12-05",
+   "exec_day": "2026-12-06",
+   "rule": {
+    "votes": 0,
+    "rules": 38,
+    "families_if_flat": {
+     "media": {
+      "long": 0,
+      "total": 16
+     },
+     "momentum": {
+      "long": 0,
+      "total": 13
+     },
+     "canal": {
+      "long": 0,
+      "total": 9
+     }
+    },
+    "close": 43078.71,
+    "vol30": 0.7136,
+    "exposure": 0,
+    "entry_level": 75583.23,
+    "exit_level": 71918.65
+   },
+   "portfolio": {
+    "equity_at_close": 950.09,
+    "return_pct": -4.99,
+    "hold_return_pct": -42.26,
+    "start": "2026-11-12",
+    "basis": "close"
+   },
+   "portfolio_alt": {
+    "fee_per_side": 0.002,
+    "equity_at_close": 1000,
+    "return_pct": 0,
+    "hold_return_pct": -33.74,
+    "start": "2026-11-17",
+    "basis": "close"
+   },
+   "mia": {
+    "verdict": "OK",
+    "code_verdict": "OK",
+    "day": "2026-12-05"
+   },
+   "tv": null,
+   "match": true,
+   "logged_utc": "2026-12-06T00:30:36Z",
+   "prev": "3a49f31b95330e0633c005515c7fac899d8660d3c1ce83f9edfdf61a9d44d99b",
+   "hash": "4cf4ee03fab59ccc4c1c1a614eaad4355a1832d6dc09ab34daf8c41d89f1d7b1"
   }
  ]
 }
