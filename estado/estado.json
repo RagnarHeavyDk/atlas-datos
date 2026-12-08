@@ -2,42 +2,42 @@
  "schema": "atlas-estado/1",
  "rule": "atlas-slow-ensemble-v1",
  "symbol": "BTCUSDT",
- "day": "2026-12-06",
- "close": 46428.74,
+ "day": "2026-12-07",
+ "close": 47428.06,
  "votes": 0,
  "rules": 38,
  "exposure": 0.0,
- "vol30": 0.7838,
- "entry_level": 75262.01,
- "exit_level": 71895.07,
- "entry_distance_pct": 62.1,
- "exit_distance_pct": 54.85,
+ "vol30": 0.7928,
+ "entry_level": 74956.41,
+ "exit_level": 71811.31,
+ "entry_distance_pct": 58.04,
+ "exit_distance_pct": 51.41,
  "next_votes": {
   "up": [
    {
     "family": "momentum",
     "n": 182,
-    "price": 63085.99
-   },
-   {
-    "family": "momentum",
-    "n": 126,
-    "price": 63520.0
+    "price": 61730.0
    },
    {
     "family": "momentum",
     "n": 168,
-    "price": 64020.01
+    "price": 62734.57
    },
    {
     "family": "momentum",
     "n": 154,
-    "price": 64042.02
+    "price": 63363.99
+   },
+   {
+    "family": "momentum",
+    "n": 126,
+    "price": 64106.56
    },
    {
     "family": "momentum",
     "n": 112,
-    "price": 64532.1
+    "price": 64725.42
    }
   ],
   "down": []
@@ -56,11 +56,11 @@
    "total": 9
   }
  },
- "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 75.262 $ (+62.1 %), con una exposición de 25 %.",
+ "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 74.956 $ (+58.0 %), con una exposición de 25 %.",
  "portfolio": {
   "equity_at_close": 950.09,
   "return_pct": -4.99,
-  "hold_return_pct": -37.77,
+  "hold_return_pct": -36.43,
   "start": "2026-11-12",
   "basis": "close"
  },
@@ -68,14 +68,14 @@
   "fee_per_side": 0.002,
   "equity_at_close": 1000.0,
   "return_pct": 0.0,
-  "hold_return_pct": -28.59,
+  "hold_return_pct": -27.05,
   "start": "2026-11-17",
   "basis": "close"
  },
  "mia": {
   "verdict": "OK",
-  "day": "2026-12-06"
+  "day": "2026-12-07"
  },
- "published_utc": "2026-12-07T00:32:39Z",
+ "published_utc": "2026-12-08T00:30:24Z",
  "simulation_only": true
 }
