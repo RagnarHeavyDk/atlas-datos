@@ -2,42 +2,42 @@
  "schema": "atlas-estado/1",
  "rule": "atlas-slow-ensemble-v1",
  "symbol": "BTCUSDT",
- "day": "2026-12-10",
- "close": 46920.25,
+ "day": "2026-12-11",
+ "close": 46962.88,
  "votes": 0,
  "rules": 38,
  "exposure": 0.0,
- "vol30": 0.862,
- "entry_level": 74458.07,
- "exit_level": 71547.88,
- "entry_distance_pct": 58.69,
- "exit_distance_pct": 52.49,
+ "vol30": 0.8615,
+ "entry_level": 74164.21,
+ "exit_level": 71442.93,
+ "entry_distance_pct": 57.92,
+ "exit_distance_pct": 52.13,
  "next_votes": {
   "up": [
    {
     "family": "momentum",
     "n": 168,
-    "price": 60097.27
-   },
-   {
-    "family": "momentum",
-    "n": 182,
-    "price": 63580.01
-   },
-   {
-    "family": "momentum",
-    "n": 140,
-    "price": 64139.99
+    "price": 60029.0
    },
    {
     "family": "momentum",
     "n": 154,
-    "price": 64161.72
+    "price": 63819.0
+   },
+   {
+    "family": "momentum",
+    "n": 140,
+    "price": 64375.0
+   },
+   {
+    "family": "momentum",
+    "n": 182,
+    "price": 64458.01
    },
    {
     "family": "momentum",
     "n": 126,
-    "price": 64923.19
+    "price": 64962.6
    }
   ],
   "down": []
@@ -56,11 +56,11 @@
    "total": 9
   }
  },
- "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 74.458 $ (+58.7 %), con una exposición de 25 %.",
+ "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 74.164 $ (+57.9 %), con una exposición de 25 %.",
  "portfolio": {
   "equity_at_close": 950.09,
   "return_pct": -4.99,
-  "hold_return_pct": -37.11,
+  "hold_return_pct": -37.06,
   "start": "2026-11-12",
   "basis": "close"
  },
@@ -68,14 +68,14 @@
   "fee_per_side": 0.002,
   "equity_at_close": 1000.0,
   "return_pct": 0.0,
-  "hold_return_pct": -27.83,
+  "hold_return_pct": -27.76,
   "start": "2026-11-17",
   "basis": "close"
  },
  "mia": {
   "verdict": "OK",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
- "published_utc": "2026-12-11T00:33:22Z",
+ "published_utc": "2026-12-12T00:33:58Z",
  "simulation_only": true
 }
