@@ -2,42 +2,42 @@
  "schema": "atlas-estado/1",
  "rule": "atlas-slow-ensemble-v1",
  "symbol": "BTCUSDT",
- "day": "2026-12-14",
- "close": 45740.22,
+ "day": "2026-12-15",
+ "close": 44306.35,
  "votes": 0,
  "rules": 38,
  "exposure": 0.0,
- "vol30": 0.8442,
- "entry_level": 73479.76,
- "exit_level": 71136.46,
- "entry_distance_pct": 60.65,
- "exit_distance_pct": 55.52,
+ "vol30": 0.8401,
+ "entry_level": 73308.17,
+ "exit_level": 71018.5,
+ "entry_distance_pct": 65.46,
+ "exit_distance_pct": 60.29,
  "next_votes": {
   "up": [
    {
     "family": "momentum",
     "n": 168,
-    "price": 58624.71
+    "price": 60024.0
    },
    {
     "family": "momentum",
     "n": 126,
-    "price": 63600.0
+    "price": 63479.99
    },
    {
     "family": "momentum",
     "n": 140,
-    "price": 63915.0
+    "price": 63984.28
    },
    {
     "family": "momentum",
-    "n": 154,
-    "price": 65043.98
+    "n": 196,
+    "price": 64142.75
    },
    {
     "family": "momentum",
     "n": 182,
-    "price": 65675.01
+    "price": 64509.4
    }
   ],
   "down": []
@@ -56,11 +56,11 @@
    "total": 9
   }
  },
- "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 73.480 $ (+60.6 %), con una exposición de 25 %.",
+ "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 73.308 $ (+65.5 %), con una exposición de 25 %.",
  "portfolio": {
   "equity_at_close": 950.09,
   "return_pct": -4.99,
-  "hold_return_pct": -38.7,
+  "hold_return_pct": -40.62,
   "start": "2026-11-12",
   "basis": "close"
  },
@@ -68,14 +68,14 @@
   "fee_per_side": 0.002,
   "equity_at_close": 1000.0,
   "return_pct": 0.0,
-  "hold_return_pct": -29.64,
+  "hold_return_pct": -31.85,
   "start": "2026-11-17",
   "basis": "close"
  },
  "mia": {
   "verdict": "OK",
-  "day": "2026-12-14"
+  "day": "2026-12-15"
  },
- "published_utc": "2026-12-15T00:27:15Z",
+ "published_utc": "2026-12-16T00:29:28Z",
  "simulation_only": true
 }
