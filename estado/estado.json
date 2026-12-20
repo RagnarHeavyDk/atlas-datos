@@ -2,42 +2,42 @@
  "schema": "atlas-estado/1",
  "rule": "atlas-slow-ensemble-v1",
  "symbol": "BTCUSDT",
- "day": "2026-12-18",
- "close": 45741.63,
+ "day": "2026-12-19",
+ "close": 47076.66,
  "votes": 0,
  "rules": 38,
  "exposure": 0.0,
- "vol30": 0.8508,
- "entry_level": 73043.16,
- "exit_level": 70682.84,
- "entry_distance_pct": 59.69,
- "exit_distance_pct": 54.53,
+ "vol30": 0.8614,
+ "entry_level": 72332.76,
+ "exit_level": 70574.18,
+ "entry_distance_pct": 53.65,
+ "exit_distance_pct": 49.91,
  "next_votes": {
   "up": [
    {
     "family": "momentum",
-    "n": 196,
-    "price": 60884.62
-   },
-   {
-    "family": "momentum",
-    "n": 140,
-    "price": 62823.64
-   },
-   {
-    "family": "momentum",
     "n": 126,
-    "price": 63086.01
-   },
-   {
-    "family": "momentum",
-    "n": 168,
-    "price": 63144.01
+    "price": 62900.0
    },
    {
     "family": "momentum",
     "n": 182,
-    "price": 64298.01
+    "price": 63311.99
+   },
+   {
+    "family": "momentum",
+    "n": 196,
+    "price": 63332.01
+   },
+   {
+    "family": "momentum",
+    "n": 140,
+    "price": 63570.0
+   },
+   {
+    "family": "momentum",
+    "n": 168,
+    "price": 63650.0
    }
   ],
   "down": []
@@ -56,11 +56,11 @@
    "total": 9
   }
  },
- "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 73.043 $ (+59.7 %), con una exposición de 25 %.",
+ "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 72.333 $ (+53.6 %), con una exposición de 25 %.",
  "portfolio": {
   "equity_at_close": 950.09,
   "return_pct": -4.99,
-  "hold_return_pct": -38.69,
+  "hold_return_pct": -36.91,
   "start": "2026-11-12",
   "basis": "close"
  },
@@ -68,14 +68,14 @@
   "fee_per_side": 0.002,
   "equity_at_close": 1000.0,
   "return_pct": 0.0,
-  "hold_return_pct": -29.64,
+  "hold_return_pct": -27.59,
   "start": "2026-11-17",
   "basis": "close"
  },
  "mia": {
   "verdict": "OK",
-  "day": "2026-12-18"
+  "day": "2026-12-19"
  },
- "published_utc": "2026-12-19T00:30:30Z",
+ "published_utc": "2026-12-20T00:30:52Z",
  "simulation_only": true
 }
