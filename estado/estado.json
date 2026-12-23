@@ -2,42 +2,42 @@
  "schema": "atlas-estado/1",
  "rule": "atlas-slow-ensemble-v1",
  "symbol": "BTCUSDT",
- "day": "2026-12-21",
- "close": 45047.52,
+ "day": "2026-12-22",
+ "close": 48033.77,
  "votes": 0,
  "rules": 38,
  "exposure": 0.0,
- "vol30": 0.8456,
- "entry_level": 74131.55,
- "exit_level": 70339.35,
- "entry_distance_pct": 64.56,
- "exit_distance_pct": 56.14,
+ "vol30": 0.8796,
+ "entry_level": 71605.07,
+ "exit_level": 70221.84,
+ "entry_distance_pct": 49.07,
+ "exit_distance_pct": 46.19,
  "next_votes": {
   "up": [
    {
     "family": "momentum",
-    "n": 196,
-    "price": 61730.0
+    "n": 182,
+    "price": 61077.99
    },
    {
     "family": "momentum",
-    "n": 182,
-    "price": 62734.57
+    "n": 196,
+    "price": 61510.99
    },
    {
     "family": "momentum",
     "n": 168,
-    "price": 63363.99
+    "price": 62290.0
    },
    {
     "family": "momentum",
     "n": 140,
-    "price": 64106.56
+    "price": 64665.23
    },
    {
     "family": "momentum",
-    "n": 126,
-    "price": 64725.42
+    "n": 154,
+    "price": 66114.49
    }
   ],
   "down": []
@@ -56,11 +56,11 @@
    "total": 9
   }
  },
- "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 74.132 $ (+64.6 %), con una exposición de 25 %.",
+ "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 71.605 $ (+49.1 %), con una exposición de 25 %.",
  "portfolio": {
   "equity_at_close": 950.09,
   "return_pct": -4.99,
-  "hold_return_pct": -39.62,
+  "hold_return_pct": -35.62,
   "start": "2026-11-12",
   "basis": "close"
  },
@@ -68,14 +68,14 @@
   "fee_per_side": 0.002,
   "equity_at_close": 1000.0,
   "return_pct": 0.0,
-  "hold_return_pct": -30.71,
+  "hold_return_pct": -26.12,
   "start": "2026-11-17",
   "basis": "close"
  },
  "mia": {
   "verdict": "OK",
-  "day": "2026-12-21"
+  "day": "2026-12-22"
  },
- "published_utc": "2026-12-22T00:28:14Z",
+ "published_utc": "2026-12-23T00:27:30Z",
  "simulation_only": true
 }
