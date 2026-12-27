@@ -2,42 +2,42 @@
  "schema": "atlas-estado/1",
  "rule": "atlas-slow-ensemble-v1",
  "symbol": "BTCUSDT",
- "day": "2026-12-22",
- "close": 48033.77,
+ "day": "2026-12-26",
+ "close": 49345.75,
  "votes": 0,
  "rules": 38,
  "exposure": 0.0,
- "vol30": 0.8796,
- "entry_level": 71605.07,
- "exit_level": 70221.84,
- "entry_distance_pct": 49.07,
- "exit_distance_pct": 46.19,
+ "vol30": 0.8981,
+ "entry_level": 73674.39,
+ "exit_level": 69746.12,
+ "entry_distance_pct": 49.3,
+ "exit_distance_pct": 41.34,
  "next_votes": {
   "up": [
    {
     "family": "momentum",
     "n": 182,
-    "price": 61077.99
-   },
-   {
-    "family": "momentum",
-    "n": 196,
-    "price": 61510.99
+    "price": 59577.01
    },
    {
     "family": "momentum",
     "n": 168,
-    "price": 62290.0
+    "price": 63780.0
    },
    {
     "family": "momentum",
     "n": 140,
-    "price": 64665.23
+    "price": 64901.59
    },
    {
     "family": "momentum",
     "n": 154,
-    "price": 66114.49
+    "price": 65399.99
+   },
+   {
+    "family": "canal",
+    "n": 40,
+    "price": 65447.0
    }
   ],
   "down": []
@@ -56,11 +56,11 @@
    "total": 9
   }
  },
- "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 71.605 $ (+49.1 %), con una exposición de 25 %.",
+ "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 73.674 $ (+49.3 %), con una exposición de 25 %.",
  "portfolio": {
   "equity_at_close": 950.09,
   "return_pct": -4.99,
-  "hold_return_pct": -35.62,
+  "hold_return_pct": -33.86,
   "start": "2026-11-12",
   "basis": "close"
  },
@@ -68,14 +68,14 @@
   "fee_per_side": 0.002,
   "equity_at_close": 1000.0,
   "return_pct": 0.0,
-  "hold_return_pct": -26.12,
+  "hold_return_pct": -24.1,
   "start": "2026-11-17",
   "basis": "close"
  },
  "mia": {
   "verdict": "OK",
-  "day": "2026-12-22"
+  "day": "2026-12-26"
  },
- "published_utc": "2026-12-23T00:27:30Z",
+ "published_utc": "2026-12-27T08:33:06Z",
  "simulation_only": true
 }
