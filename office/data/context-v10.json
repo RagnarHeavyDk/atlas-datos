@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T08:33:15.466Z",
+  "checked_at": "2026-12-28T20:35:35.390Z",
   "macro": {
     "version": "atlas-macro-pulse-v0.2",
     "reference_month": "2026-11",
@@ -54,7 +54,7 @@
         "unemployment_pct": 4.0,
         "m2_billions": 14460.2,
         "effective_rate_pct": 2.4,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-02",
@@ -62,7 +62,7 @@
         "unemployment_pct": 3.8,
         "m2_billions": 14506.6,
         "effective_rate_pct": 2.4,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-03",
@@ -70,7 +70,7 @@
         "unemployment_pct": 3.8,
         "m2_billions": 14559.5,
         "effective_rate_pct": 2.41,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-04",
@@ -78,7 +78,7 @@
         "unemployment_pct": 3.7,
         "m2_billions": 14594.0,
         "effective_rate_pct": 2.42,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-05",
@@ -86,7 +86,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 14703.2,
         "effective_rate_pct": 2.39,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-06",
@@ -94,7 +94,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 14798.8,
         "effective_rate_pct": 2.38,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-07",
@@ -102,7 +102,7 @@
         "unemployment_pct": 3.7,
         "m2_billions": 14882.7,
         "effective_rate_pct": 2.4,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-08",
@@ -110,7 +110,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 14974.4,
         "effective_rate_pct": 2.13,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-09",
@@ -118,7 +118,7 @@
         "unemployment_pct": 3.5,
         "m2_billions": 15047.2,
         "effective_rate_pct": 2.04,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-10",
@@ -126,7 +126,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 15185.6,
         "effective_rate_pct": 1.83,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-11",
@@ -134,7 +134,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 15301.3,
         "effective_rate_pct": 1.55,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2019-12",
@@ -142,7 +142,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 15351.5,
         "effective_rate_pct": 1.55,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-01",
@@ -150,7 +150,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 15425.0,
         "effective_rate_pct": 1.55,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-02",
@@ -158,7 +158,7 @@
         "unemployment_pct": 3.5,
         "m2_billions": 15492.8,
         "effective_rate_pct": 1.58,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-03",
@@ -166,7 +166,7 @@
         "unemployment_pct": 4.4,
         "m2_billions": 16034.4,
         "effective_rate_pct": 0.65,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-04",
@@ -174,7 +174,7 @@
         "unemployment_pct": 14.8,
         "m2_billions": 17064.0,
         "effective_rate_pct": 0.05,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-05",
@@ -182,7 +182,7 @@
         "unemployment_pct": 13.2,
         "m2_billions": 17931.9,
         "effective_rate_pct": 0.05,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-06",
@@ -190,7 +190,7 @@
         "unemployment_pct": 11.0,
         "m2_billions": 18180.0,
         "effective_rate_pct": 0.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-07",
@@ -198,7 +198,7 @@
         "unemployment_pct": 10.2,
         "m2_billions": 18331.4,
         "effective_rate_pct": 0.09,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-08",
@@ -206,7 +206,7 @@
         "unemployment_pct": 8.4,
         "m2_billions": 18413.3,
         "effective_rate_pct": 0.1,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-09",
@@ -214,7 +214,7 @@
         "unemployment_pct": 7.8,
         "m2_billions": 18605.0,
         "effective_rate_pct": 0.09,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-10",
@@ -222,7 +222,7 @@
         "unemployment_pct": 6.9,
         "m2_billions": 18759.9,
         "effective_rate_pct": 0.09,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-11",
@@ -230,7 +230,7 @@
         "unemployment_pct": 6.7,
         "m2_billions": 19002.4,
         "effective_rate_pct": 0.09,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2020-12",
@@ -238,7 +238,7 @@
         "unemployment_pct": 6.7,
         "m2_billions": 19119.4,
         "effective_rate_pct": 0.09,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-01",
@@ -246,7 +246,7 @@
         "unemployment_pct": 6.4,
         "m2_billions": 19375.3,
         "effective_rate_pct": 0.09,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-02",
@@ -254,7 +254,7 @@
         "unemployment_pct": 6.2,
         "m2_billions": 19641.4,
         "effective_rate_pct": 0.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-03",
@@ -262,7 +262,7 @@
         "unemployment_pct": 6.1,
         "m2_billions": 19874.5,
         "effective_rate_pct": 0.07,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-04",
@@ -270,7 +270,7 @@
         "unemployment_pct": 6.1,
         "m2_billions": 20174.2,
         "effective_rate_pct": 0.07,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-05",
@@ -278,7 +278,7 @@
         "unemployment_pct": 5.8,
         "m2_billions": 20457.7,
         "effective_rate_pct": 0.06,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-06",
@@ -286,7 +286,7 @@
         "unemployment_pct": 5.9,
         "m2_billions": 20472.0,
         "effective_rate_pct": 0.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-07",
@@ -294,7 +294,7 @@
         "unemployment_pct": 5.4,
         "m2_billions": 20636.8,
         "effective_rate_pct": 0.1,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-08",
@@ -302,7 +302,7 @@
         "unemployment_pct": 5.1,
         "m2_billions": 20893.4,
         "effective_rate_pct": 0.09,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-09",
@@ -310,7 +310,7 @@
         "unemployment_pct": 4.7,
         "m2_billions": 21062.0,
         "effective_rate_pct": 0.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-10",
@@ -318,7 +318,7 @@
         "unemployment_pct": 4.5,
         "m2_billions": 21149.8,
         "effective_rate_pct": 0.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-11",
@@ -326,7 +326,7 @@
         "unemployment_pct": 4.1,
         "m2_billions": 21328.2,
         "effective_rate_pct": 0.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2021-12",
@@ -334,7 +334,7 @@
         "unemployment_pct": 3.9,
         "m2_billions": 21488.2,
         "effective_rate_pct": 0.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-01",
@@ -342,7 +342,7 @@
         "unemployment_pct": 4.0,
         "m2_billions": 21623.5,
         "effective_rate_pct": 0.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-02",
@@ -350,7 +350,7 @@
         "unemployment_pct": 3.9,
         "m2_billions": 21706.0,
         "effective_rate_pct": 0.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-03",
@@ -358,7 +358,7 @@
         "unemployment_pct": 3.7,
         "m2_billions": 21770.7,
         "effective_rate_pct": 0.2,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-04",
@@ -366,7 +366,7 @@
         "unemployment_pct": 3.7,
         "m2_billions": 21750.8,
         "effective_rate_pct": 0.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-05",
@@ -374,7 +374,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 21700.2,
         "effective_rate_pct": 0.77,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-06",
@@ -382,7 +382,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 21630.9,
         "effective_rate_pct": 1.21,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-07",
@@ -390,7 +390,7 @@
         "unemployment_pct": 3.5,
         "m2_billions": 21631.8,
         "effective_rate_pct": 1.68,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-08",
@@ -398,7 +398,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 21621.9,
         "effective_rate_pct": 2.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-09",
@@ -406,7 +406,7 @@
         "unemployment_pct": 3.5,
         "m2_billions": 21520.8,
         "effective_rate_pct": 2.56,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-10",
@@ -414,7 +414,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 21443.7,
         "effective_rate_pct": 3.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-11",
@@ -422,7 +422,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 21388.5,
         "effective_rate_pct": 3.78,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2022-12",
@@ -430,7 +430,7 @@
         "unemployment_pct": 3.5,
         "m2_billions": 21272.8,
         "effective_rate_pct": 4.1,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-01",
@@ -438,7 +438,7 @@
         "unemployment_pct": 3.5,
         "m2_billions": 21261.6,
         "effective_rate_pct": 4.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-02",
@@ -446,7 +446,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 21241.6,
         "effective_rate_pct": 4.57,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-03",
@@ -454,7 +454,7 @@
         "unemployment_pct": 3.5,
         "m2_billions": 20932.6,
         "effective_rate_pct": 4.65,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-04",
@@ -462,7 +462,7 @@
         "unemployment_pct": 3.4,
         "m2_billions": 20737.8,
         "effective_rate_pct": 4.83,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-05",
@@ -470,7 +470,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 20808.0,
         "effective_rate_pct": 5.06,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-06",
@@ -478,7 +478,7 @@
         "unemployment_pct": 3.6,
         "m2_billions": 20777.3,
         "effective_rate_pct": 5.08,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-07",
@@ -486,7 +486,7 @@
         "unemployment_pct": 3.5,
         "m2_billions": 20770.3,
         "effective_rate_pct": 5.12,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-08",
@@ -494,7 +494,7 @@
         "unemployment_pct": 3.7,
         "m2_billions": 20759.2,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-09",
@@ -502,7 +502,7 @@
         "unemployment_pct": 3.7,
         "m2_billions": 20729.8,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-10",
@@ -510,7 +510,7 @@
         "unemployment_pct": 3.9,
         "m2_billions": 20712.3,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-11",
@@ -518,7 +518,7 @@
         "unemployment_pct": 3.7,
         "m2_billions": 20724.0,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2023-12",
@@ -526,7 +526,7 @@
         "unemployment_pct": 3.8,
         "m2_billions": 20753.6,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-01",
@@ -534,7 +534,7 @@
         "unemployment_pct": 3.7,
         "m2_billions": 20808.5,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-02",
@@ -542,7 +542,7 @@
         "unemployment_pct": 3.9,
         "m2_billions": 20896.0,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-03",
@@ -550,7 +550,7 @@
         "unemployment_pct": 3.9,
         "m2_billions": 20940.9,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-04",
@@ -558,7 +558,7 @@
         "unemployment_pct": 3.9,
         "m2_billions": 20929.9,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-05",
@@ -566,7 +566,7 @@
         "unemployment_pct": 3.9,
         "m2_billions": 20995.3,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-06",
@@ -574,7 +574,7 @@
         "unemployment_pct": 4.1,
         "m2_billions": 21045.0,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-07",
@@ -582,7 +582,7 @@
         "unemployment_pct": 4.2,
         "m2_billions": 21072.7,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-08",
@@ -590,7 +590,7 @@
         "unemployment_pct": 4.2,
         "m2_billions": 21165.8,
         "effective_rate_pct": 5.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-09",
@@ -598,7 +598,7 @@
         "unemployment_pct": 4.1,
         "m2_billions": 21249.9,
         "effective_rate_pct": 5.13,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-10",
@@ -606,7 +606,7 @@
         "unemployment_pct": 4.1,
         "m2_billions": 21311.1,
         "effective_rate_pct": 4.83,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-11",
@@ -614,7 +614,7 @@
         "unemployment_pct": 4.2,
         "m2_billions": 21429.3,
         "effective_rate_pct": 4.64,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2024-12",
@@ -622,7 +622,7 @@
         "unemployment_pct": 4.1,
         "m2_billions": 21462.0,
         "effective_rate_pct": 4.48,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-01",
@@ -630,7 +630,7 @@
         "unemployment_pct": 4.0,
         "m2_billions": 21513.6,
         "effective_rate_pct": 4.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-02",
@@ -638,7 +638,7 @@
         "unemployment_pct": 4.2,
         "m2_billions": 21581.1,
         "effective_rate_pct": 4.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-03",
@@ -646,7 +646,7 @@
         "unemployment_pct": 4.2,
         "m2_billions": 21657.4,
         "effective_rate_pct": 4.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-04",
@@ -654,7 +654,7 @@
         "unemployment_pct": 4.2,
         "m2_billions": 21743.3,
         "effective_rate_pct": 4.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-05",
@@ -662,7 +662,7 @@
         "unemployment_pct": 4.3,
         "m2_billions": 21808.8,
         "effective_rate_pct": 4.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-06",
@@ -670,7 +670,7 @@
         "unemployment_pct": 4.1,
         "m2_billions": 21916.1,
         "effective_rate_pct": 4.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-07",
@@ -678,7 +678,7 @@
         "unemployment_pct": 4.3,
         "m2_billions": 21998.1,
         "effective_rate_pct": 4.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-08",
@@ -686,7 +686,7 @@
         "unemployment_pct": 4.3,
         "m2_billions": 22065.9,
         "effective_rate_pct": 4.33,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-09",
@@ -694,7 +694,7 @@
         "unemployment_pct": 4.4,
         "m2_billions": 22149.2,
         "effective_rate_pct": 4.22,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-10",
@@ -702,7 +702,7 @@
         "unemployment_pct": null,
         "m2_billions": 22223.1,
         "effective_rate_pct": 4.09,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-11",
@@ -710,7 +710,7 @@
         "unemployment_pct": 4.5,
         "m2_billions": 22253.2,
         "effective_rate_pct": 3.88,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2025-12",
@@ -718,7 +718,7 @@
         "unemployment_pct": 4.4,
         "m2_billions": 22328.8,
         "effective_rate_pct": 3.72,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-01",
@@ -726,7 +726,7 @@
         "unemployment_pct": 4.3,
         "m2_billions": 22386.7,
         "effective_rate_pct": 3.64,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-02",
@@ -734,7 +734,7 @@
         "unemployment_pct": 4.4,
         "m2_billions": 22572.3,
         "effective_rate_pct": 3.64,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-03",
@@ -742,7 +742,7 @@
         "unemployment_pct": 4.3,
         "m2_billions": 22613.9,
         "effective_rate_pct": 3.64,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-04",
@@ -750,7 +750,7 @@
         "unemployment_pct": 4.3,
         "m2_billions": 22728.0,
         "effective_rate_pct": 3.64,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-05",
@@ -758,7 +758,7 @@
         "unemployment_pct": 4.3,
         "m2_billions": 22980.7,
         "effective_rate_pct": 3.63,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-06",
@@ -766,7 +766,7 @@
         "unemployment_pct": 4.2,
         "m2_billions": 23077.6,
         "effective_rate_pct": 3.63,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-07",
@@ -774,7 +774,7 @@
         "unemployment_pct": 4.1,
         "m2_billions": 23177.3,
         "effective_rate_pct": 3.63,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-08",
@@ -782,7 +782,7 @@
         "unemployment_pct": 4.1,
         "m2_billions": 23300.8,
         "effective_rate_pct": 3.63,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-09",
@@ -790,7 +790,7 @@
         "unemployment_pct": 4.2,
         "m2_billions": 23414.3,
         "effective_rate_pct": 3.75,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-10",
@@ -798,7 +798,7 @@
         "unemployment_pct": 4.1,
         "m2_billions": 23532.1,
         "effective_rate_pct": 3.88,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       },
       {
         "month": "2026-11",
@@ -806,35 +806,35 @@
         "unemployment_pct": 4.0,
         "m2_billions": 23623.4,
         "effective_rate_pct": 3.88,
-        "available_at": "2026-12-27T08:33:15.466Z"
+        "available_at": "2026-12-28T20:35:35.390Z"
       }
     ]
   },
   "fear": {
-    "value": 16,
+    "value": 13,
     "classification": "Extreme Fear",
-    "timestamp": 1798329600000
+    "timestamp": 1798416000000
   },
   "provenance": {
     "bls": {
       "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
-      "sha256": "fa0978f6fe205ac212ee8539cbc6bb4cbb796b2e194389fc4dfd40dfe2f6a2cd",
-      "retrieved_at": "2026-12-27T08:33:14.812Z"
+      "sha256": "94b32eb93f6e6690df8abc7f43493bd1359fd44417400080b29583ae39fd61f4",
+      "retrieved_at": "2026-12-28T20:35:34.818Z"
     },
     "m2": {
       "url": "https://www.federalreserve.gov/datadownload/Output.aspx?filetype=csv&from=&label=include&lastobs=&layout=seriescolumn&rel=H6&series=798e2796917702a5f8423426ba7e6b42&to=&type=package",
       "sha256": "c1e9d0f8710b1b5df94fd425e4919b6eea2aa48c9966e9f29c7f1799910e5477",
-      "retrieved_at": "2026-12-27T08:33:15.112Z"
+      "retrieved_at": "2026-12-28T20:35:35.030Z"
     },
     "rates": {
       "url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=d7e27b7b09a3a7feae95b9c61781fcd8&lastobs=100&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package",
       "sha256": "504732b57e42a99729d5c0415477c4ab58ca026380588449606820ddf3bb7c51",
-      "retrieved_at": "2026-12-27T08:33:15.298Z"
+      "retrieved_at": "2026-12-28T20:35:35.223Z"
     },
     "fear": {
       "url": "https://api.alternative.me/fng/?limit=1",
-      "sha256": "d1301258a8003b37432d70f105385011c02d392f0a6a9c0d6dc7e9ecaca79844",
-      "retrieved_at": "2026-12-27T08:33:15.460Z"
+      "sha256": "4b5cea02a6d6648f7face6a41a58f92c24b6812c6f423502e5a4fbd8cee1c23e",
+      "retrieved_at": "2026-12-28T20:35:35.383Z"
     }
   }
 }
