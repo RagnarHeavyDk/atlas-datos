@@ -2,42 +2,42 @@
  "schema": "atlas-estado/1",
  "rule": "atlas-slow-ensemble-v1",
  "symbol": "BTCUSDT",
- "day": "2026-12-26",
- "close": 49345.75,
+ "day": "2026-12-27",
+ "close": 49282.2,
  "votes": 0,
  "rules": 38,
  "exposure": 0.0,
- "vol30": 0.8981,
- "entry_level": 73674.39,
- "exit_level": 69746.12,
- "entry_distance_pct": 49.3,
- "exit_distance_pct": 41.34,
+ "vol30": 0.8982,
+ "entry_level": 71408.9,
+ "exit_level": 69479.84,
+ "entry_distance_pct": 44.9,
+ "exit_distance_pct": 40.98,
  "next_votes": {
   "up": [
    {
     "family": "momentum",
     "n": 182,
-    "price": 59577.01
+    "price": 60260.21
    },
    {
     "family": "momentum",
     "n": 168,
-    "price": 63780.0
-   },
-   {
-    "family": "momentum",
-    "n": 140,
-    "price": 64901.59
+    "price": 62334.52
    },
    {
     "family": "momentum",
     "n": 154,
-    "price": 65399.99
+    "price": 63755.86
+   },
+   {
+    "family": "momentum",
+    "n": 140,
+    "price": 63970.01
    },
    {
     "family": "canal",
     "n": 40,
-    "price": 65447.0
+    "price": 65002.0
    }
   ],
   "down": []
@@ -56,11 +56,11 @@
    "total": 9
   }
  },
- "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 73.674 $ (+49.3 %), con una exposición de 25 %.",
+ "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 71.409 $ (+44.9 %), con una exposición de 25 %.",
  "portfolio": {
   "equity_at_close": 950.09,
   "return_pct": -4.99,
-  "hold_return_pct": -33.86,
+  "hold_return_pct": -33.95,
   "start": "2026-11-12",
   "basis": "close"
  },
@@ -68,14 +68,14 @@
   "fee_per_side": 0.002,
   "equity_at_close": 1000.0,
   "return_pct": 0.0,
-  "hold_return_pct": -24.1,
+  "hold_return_pct": -24.2,
   "start": "2026-11-17",
   "basis": "close"
  },
  "mia": {
   "verdict": "OK",
-  "day": "2026-12-26"
+  "day": "2026-12-27"
  },
- "published_utc": "2026-12-27T08:33:06Z",
+ "published_utc": "2026-12-28T20:35:25Z",
  "simulation_only": true
 }
