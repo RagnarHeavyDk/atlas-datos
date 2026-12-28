@@ -1,6 +1,6 @@
 {
   "schema": "atlas-live/1",
-  "generated_utc": "2026-12-28T20:35:33+00:00",
+  "generated_utc": "2026-12-28T20:36:55+00:00",
   "simulation_only": true,
   "note": "Simulacion. No es una recomendacion ni una promesa de rentabilidad.",
   "bot": {
@@ -80,15 +80,15 @@
       "equity_at_close": 950.09
     },
     "hold_benchmark": {
-      "equity": 651.65,
-      "return_pct": -34.84,
+      "equity": 651.55,
+      "return_pct": -34.85,
       "equity_at_close": 660.51,
       "max_drawdown_pct": -42.26
     },
-    "status_generated_utc": "2026-12-28T20:35:07.069823+00:00",
+    "status_generated_utc": "2026-12-28T20:36:32.653353+00:00",
     "decisions": [
       {
-        "run_utc": "2026-12-28T20:35:07.170490+00:00",
+        "run_utc": "2026-12-28T20:36:32.759234+00:00",
         "exec_day": "2026-12-28",
         "signal_day": "2026-12-27",
         "signal_close": "49282.2",
@@ -136,11 +136,11 @@
         {
           "comprobacion": "manual",
           "gravedad": "baja",
-          "evidencia": "replica_binance.json: retroactive_start = true; start_date = 2026-11-12; portfolio.days = 46; portfolio.trades = 2",
-          "explicacion": "La simulación empieza con fecha retroactiva y solo cubre pocos días y 2 operaciones. La comparación con mantener BTC no debe presentarse como prueba de que la regla funciona."
+          "evidencia": "replica_binance.json: retroactive_start = true; portfolio.days = 46; portfolio.trades = 2",
+          "explicacion": "La cartera simulada parte de una fecha pasada (start_date 2026-11-12) y tiene pocos días y solo 2 operaciones. Sirve como seguimiento, pero no prueba que la regla funcione."
         }
       ],
-      "resumen": "Todas las comprobaciones pasan (checks.json: code_verdict = OK) y Binance y Kraken coinciden al cierre de 2026-12-27. La regla está fuera con 0/38 votos y exposición objetivo 0.0 (replica_binance.json: signal). Nota baja: el inicio es retroactivo y la muestra es corta.",
+      "resumen": "Las 10 comprobaciones pasan (checks.json: code_verdict = OK) y no veo nada material. La regla está fuera con 0/38 votos y exposición objetivo 0.0 en Binance y Kraken. Al cierre, Binance y Kraken coinciden (cartera 950.09 frente a 950.02); la muestra es corta y de inicio retroactivo.",
       "coste_tokens_aprox": null
     },
     "code_verdict": "OK",
