@@ -2,42 +2,42 @@
  "schema": "atlas-estado/1",
  "rule": "atlas-slow-ensemble-v1",
  "symbol": "BTCUSDT",
- "day": "2026-12-30",
- "close": 49999.98,
+ "day": "2026-12-31",
+ "close": 49382.95,
  "votes": 0,
  "rules": 38,
  "exposure": 0.0,
- "vol30": 0.9117,
- "entry_level": 70242.67,
- "exit_level": 68968.43,
- "entry_distance_pct": 40.49,
- "exit_distance_pct": 37.94,
+ "vol30": 0.9116,
+ "entry_level": 70082.28,
+ "exit_level": 68834.27,
+ "entry_distance_pct": 41.92,
+ "exit_distance_pct": 39.39,
  "next_votes": {
   "up": [
    {
     "family": "momentum",
-    "n": 182,
-    "price": 61560.0
+    "n": 210,
+    "price": 61056.47
    },
    {
     "family": "momentum",
-    "n": 196,
-    "price": 62958.01
+    "n": 182,
+    "price": 62583.26
+   },
+   {
+    "family": "momentum",
+    "n": 154,
+    "price": 62887.88
    },
    {
     "family": "momentum",
     "n": 140,
-    "price": 63490.86
+    "price": 63043.56
    },
    {
     "family": "momentum",
-    "n": 168,
-    "price": 63830.2
-   },
-   {
-    "family": "momentum",
-    "n": 210,
-    "price": 63885.99
+    "n": 196,
+    "price": 63543.91
    }
   ],
   "down": []
@@ -56,11 +56,11 @@
    "total": 9
   }
  },
- "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 70.243 $ (+40.5 %), con una exposición de 25 %.",
+ "summary_es": "La regla está fuera con 0/38 votos. Volvería a entrar con un cierre diario por encima de 70.082 $ (+41.9 %), con una exposición de 25 %.",
  "portfolio": {
   "equity_at_close": 950.09,
   "return_pct": -4.99,
-  "hold_return_pct": -32.99,
+  "hold_return_pct": -33.81,
   "start": "2026-11-12",
   "basis": "close"
  },
@@ -68,14 +68,14 @@
   "fee_per_side": 0.002,
   "equity_at_close": 1000.0,
   "return_pct": 0.0,
-  "hold_return_pct": -23.09,
+  "hold_return_pct": -24.04,
   "start": "2026-11-17",
   "basis": "close"
  },
  "mia": {
   "verdict": "OK",
-  "day": "2026-12-30"
+  "day": "2026-12-31"
  },
- "published_utc": "2026-12-31T00:29:27Z",
+ "published_utc": "2027-01-01T00:26:19Z",
  "simulation_only": true
 }
